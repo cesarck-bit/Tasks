@@ -69,3 +69,11 @@ addPriceBtn.addEventListener('click', addPrice);
 priceInput.addEventListener('keydown', (e) => {
   if (e.key === 'Enter') addPrice();
 });
+
+const resetTotalBtn = document.querySelector('#reset-total-btn');
+
+resetTotalBtn.addEventListener('click', () => {
+  total = 0;
+  totalEl.textContent = Total: $${total.toFixed(2)};
+  priceInput.value = '';
+});
