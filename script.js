@@ -107,7 +107,7 @@ function addPrice() {
   if (isNaN(value) || value < 0) return;
 
   total += value;
-  totalEl.textContent = Total: $${total.toFixed(2)};
+  totalEl.textContent = `Total: $${total.toFixed(2)}`;
   priceInput.value = '';
   priceInput.focus();
 }
@@ -120,7 +120,7 @@ priceInput.addEventListener('keydown', (e) => {
 
 resetTotalBtn.addEventListener('click', () => {
   total = 0;
-  totalEl.textContent = Total: $${total.toFixed(2)};
+  totalEl.textContent = `Total: $${total.toFixed(2)}`;
   priceInput.value = '';
 });
 
