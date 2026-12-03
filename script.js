@@ -79,6 +79,9 @@ resetTotalBtn.addEventListener('click', () => {
 });
 
 const clearDoneBtn = document.querySelector('#clear-done-btn');
+
 clearDoneBtn.addEventListener('click', () => {
-  console.log('Clear completed pulsado');
+  const doneItems = document.querySelectorAll('#task-list .task.done');
+  doneItems.forEach((li) => li.remove());
+  updateEmpty();
 });
