@@ -77,3 +77,8 @@ resetTotalBtn.addEventListener('click', () => {
   totalEl.textContent = `Total: $${total.toFixed(2)}`;
   priceInput.value = '';
 });
+
+const clearDoneBtn = document.querySelector('#clear-done-btn');
+clearDoneBtn.addEventListener('click', () => {
+  console.log('Clear completed pulsado');
+});
