@@ -85,3 +85,51 @@ h1 {
   font-size: 1rem;
   cursor: pointer;
 }
+
+body {
+  background: linear-gradient(135deg, #c7d2fe, #fbcfe8);
+  min-height: 100vh;
+}
+
+#add-btn,
+.price-row button {
+  background: #7c3aed;
+}
+
+#add-btn:hover,
+.price-row button:hover {
+  background: #6d28d9;
+}
+
+.price-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.price-row button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cart-total {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 2px dashed #c4b5fd;
+}
+
+.cart-total h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem;
+}
+
+#total {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6d28d9;
+  text-align: right;
+}

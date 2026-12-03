@@ -48,3 +48,24 @@ input.addEventListener('keydown', (e) => {
 });
 
 updateEmpty();
+
+const priceInput = document.querySelector('#price-input');
+const addPriceBtn = document.querySelector('#add-price-btn');
+const totalEl = document.querySelector('#total');
+let total = 0;
+
+function addPrice() {
+  const value = parseFloat(priceInput.value);
+  if (isNaN(value) || value < 0) return;
+
+  total += value;
+  totalEl.textContent = `Total: $${total.toFixed(2)}`;
+  priceInput.value = '';
+  priceInput.focus();
+}
+
+addPriceBtn.addEventListener('click', addPrice);
+
+priceInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') addPrice();
+});
